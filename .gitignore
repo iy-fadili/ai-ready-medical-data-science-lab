@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+venv/
+.venv/
+env/
+
+independent_notebook_outputs/
+*.joblib
+*.pkl
+
+.env
+.DS_Store
+Thumbs.db
+
+# Old generated project folder, not needed for this notebook-only GitHub upload.
+ai-ready-medical-ml-lab/
+
