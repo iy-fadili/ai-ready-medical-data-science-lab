@@ -108,3 +108,4 @@ This notebook is aligned with a Data Scientist / AI Data Expert profile because 
 
 This project is for educational and portfolio purposes only. It is not a medical diagnostic tool and must not be used for clinical decisions.
 
+# ai-ready-medical-data-science-lab
